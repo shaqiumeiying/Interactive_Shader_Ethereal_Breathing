@@ -12,9 +12,11 @@
   <img src="https://img.shields.io/badge/license-MIT-green" alt="License">
 </p>
 
-<p align="center">
-  <video src="https://github.com/shaqiumeiying/Interactive_Shader_Ethereal_Breathing/raw/main/Images/interactive_env.mp4" width="720" controls></video>
-</p>
+
+
+https://github.com/user-attachments/assets/f5fa0190-8a3c-444c-96a0-ebd453e87bf2
+
+
 ---
 
 ## ✨ Overview
