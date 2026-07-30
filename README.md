@@ -83,6 +83,3 @@ ProjectSettings/  # Unity project configuration
 
 Created by [**@shaqiumeiying**](https://github.com/shaqiumeiying).
 
-## 📄 License
-
-Released under the MIT License — see [`LICENSE`](LICENSE) for details.
