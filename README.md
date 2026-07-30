@@ -15,7 +15,6 @@
 <p align="center">
   <video src="https://github.com/shaqiumeiying/Interactive_Shader_Ethereal_Breathing/raw/main/Images/interactive_env.mp4" width="720" controls></video>
 </p>
-
 ---
 
 ## ✨ Overview
